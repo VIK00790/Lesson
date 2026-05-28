@@ -1,0 +1,278 @@
+* {
+    box-sizing: border-box;
+    font-family: monospace;
+
+}
+
+body {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.header-content {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    color: #244D4D;
+    justify-content: center;
+    width: 1200px;
+    height: 29px;
+    padding-bottom: 30px;
+    padding-top: 20px;
+}
+
+.div#logo {
+    display: flex;
+}
+.logo-block {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    width: 1200px;
+    justify-content: space-between;
+}
+
+.menu-block {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    column-gap: 20px;
+    cursor: pointer;
+}
+
+.menu-item {
+    transition: all 0.5s ease; /*задеркажка */
+    cursor: pointer;
+    padding: 0 20px;
+}
+
+.menu-item:hover {
+    color: rgb(30, 255, 0);
+}
+
+.card-block {
+    display: flex;
+    flex-direction: row;
+}
+
+button#loupe {
+    font-size: 30px;
+    cursor: pointer;
+}
+
+button#menu {
+    font-size: 30px;
+    cursor: pointer;
+}
+
+.main-list {
+    display: flex;
+    width: 1200px;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    
+}
+
+.main_list_item {
+    display: flex;
+    width: 1200px;
+    height: 560px;
+    background-color: #244D4D;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.main_list_item1 {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: 671px;
+    height: 231px;
+}
+
+.main_list_item_1 {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: 671px;
+    height: 231px;
+    font-size: 60px;
+    padding-bottom: 30px;
+    color: white;
+}
+
+.main_list_item_2 {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: 600px;
+    height: 231px;
+    font-size: 20px;
+    padding-bottom: 30px;
+    color: white;
+}
+
+.main_list_item_3 {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: 172px;
+    height: 56px;
+    align-items: flex-start;
+}
+
+h1 {
+    color: #244D4D;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    font-size: 30px;
+    justify-content: center;
+    padding-top: 30px;
+
+}
+
+.but {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    font-size: 30px;
+    justify-content: space-evenly;
+    padding-top: 10px;
+    padding-bottom: 70px;
+}
+
+.mass {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    font-size: 30px;
+    justify-content: center;
+    transition: all 0.5s ease;
+    cursor: pointer;
+    color: rgb(199, 197, 197);
+}
+
+.main-list2 {
+    display: flex;
+    flex-direction: row;
+    width: 1168px;
+    height: 612px;
+    flex-wrap: nowrap;
+    justify-content: space-between;
+}
+
+.div#img94 {
+    background-color: #07d691;
+    width: 631px;
+    height: 586px;
+    padding-top: 26px;
+}
+
+.main_list2_item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+.massage {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    flex-wrap: wrap;
+    width: 437px;
+    height: 135px;
+}
+
+.massage2 {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    flex-wrap: nowrap;
+    width: 437px;
+    height: 92px;
+}
+
+.name_massage1 {
+    display: flex;
+    font-size: 30px;
+    color: #244D4D;
+}
+
+.name_massage1_1 {
+    display: flex;
+    font-size: 16px;
+}
+
+.name_massage2 {
+    display: flex;
+    color: #244D4D;
+    font-size: 20px;
+}
+
+.name_massage2_1 {
+    display: flex;
+}
+
+.img_massage2 {
+    display: flex;
+    padding-right: 10px;
+}
+
+.main-list3 {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: nowrap;
+}
+
+.main_list3 {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+}
+
+.main_list3_item {
+    display: flex;
+    flex-direction: column;
+}
+
+.list3_item {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.like {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-end;
+}
+
+.arrows3 {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-end;
+}
+
+.name_massage3_1 {
+    display: flex;
+    font-size: 30px;
+}
+
+.name_massage3_2 {
+    display: flex;
+    font-size: 14px;
+    width: 700px;
+    padding-top: 15px;
+}
+
+.arrows3_1 {
+    display: flex;
+    padding-bottom: 50px;
+}
